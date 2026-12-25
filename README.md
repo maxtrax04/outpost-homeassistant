@@ -4,7 +4,7 @@ Shows the weather from [Outpost](https://github.com/maxtrax04/outpost), a self-h
 
 Home Assistant reads what Outpost already fetched, from your own server, once a minute. It sends nothing to the weather services.
 
-You need Home Assistant 2026.11 or later and Outpost 0.6.0 or later (2026.12 or later is best).
+You need Home Assistant 2026.11 or later and Outpost 2026.12.0 or later.
 
 ## Install
 

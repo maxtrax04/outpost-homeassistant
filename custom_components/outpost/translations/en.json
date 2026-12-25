@@ -18,7 +18,7 @@
       "invalid_url": "That is not a web address",
       "cannot_connect": "Nothing answered at that address",
       "not_outpost": "Something answered at that address, but it is not Outpost",
-      "too_old": "This Outpost is too old. Update it to 0.6.0 or later",
+      "too_old": "This Outpost is too old. Update it to 2026.12.0 or later",
       "unsupported": "This Outpost uses a newer data format. Update this integration"
     },
     "abort": {

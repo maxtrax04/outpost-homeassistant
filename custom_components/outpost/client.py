@@ -19,7 +19,7 @@ class OutpostNotFound(OutpostError):
 
 
 class OutpostTooOld(OutpostError):
-    """An Outpost from before 0.6.0, whose weather.json has no format version."""
+    """An early Outpost, whose weather.json has no format version."""
 
 
 class OutpostUnsupported(OutpostError):
@@ -57,7 +57,7 @@ async def fetch_weather(session: aiohttp.ClientSession, url: str) -> dict[str, A
     if not isinstance(data, dict) or data.get("app") != "Outpost":
         raise OutpostNotFound("the answer is not from Outpost")
     if data.get("schema_version") is None:
-        raise OutpostTooOld("Outpost is older than 0.6.0")
+        raise OutpostTooOld("this Outpost is too old")
     if data["schema_version"] != SCHEMA_VERSION:
         raise OutpostUnsupported(f"weather.json format {data['schema_version']} is not supported")
     return data

@@ -78,7 +78,7 @@ class OutpostWeather(SingleCoordinatorWeatherEntity[OutpostCoordinator]):
         self._attr_native_pressure_unit = units["pressure"]
         self._attr_native_wind_speed_unit = units["speed"]
         self._attr_native_visibility_unit = units["distance"]
-        # Added in Outpost 0.8.0; before that there are no amounts either
+        # Missing from early versions, which have no amounts either
         self._attr_native_precipitation_unit = units.get("precipitation")
 
         self._attr_condition = CONDITIONS.get(current.get("icon"))
