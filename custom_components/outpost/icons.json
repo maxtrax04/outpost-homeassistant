@@ -1,0 +1,9 @@
+{
+  "entity": {
+    "sensor": {
+      "alerts": { "default": "mdi:alert-outline", "state": { "0": "mdi:check-circle-outline" } },
+      "uv_index": { "default": "mdi:sun-wireless" },
+      "wind_gust": { "default": "mdi:weather-windy" }
+    }
+  }
+}

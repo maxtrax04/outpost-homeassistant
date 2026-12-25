@@ -1,0 +1,12 @@
+{
+  "domain": "outpost",
+  "name": "Outpost",
+  "codeowners": ["@maxtrax04"],
+  "config_flow": true,
+  "documentation": "https://github.com/maxtrax04/outpost-homeassistant",
+  "integration_type": "service",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/maxtrax04/outpost-homeassistant/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

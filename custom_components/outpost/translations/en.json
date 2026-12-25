@@ -1,0 +1,56 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Outpost",
+        "description": "The address you open the dashboard at, such as {example}.",
+        "data": { "url": "Address" },
+        "data_description": { "url": "Home Assistant must be able to reach it. For the add-on, set a port on its Network settings first." }
+      },
+      "reconfigure": {
+        "title": "Outpost's address",
+        "description": "The address you open the dashboard at, such as {example}.",
+        "data": { "url": "Address" },
+        "data_description": { "url": "Entities and their history are kept." }
+      }
+    },
+    "error": {
+      "invalid_url": "That is not a web address",
+      "cannot_connect": "Nothing answered at that address",
+      "not_outpost": "Something answered at that address, but it is not Outpost",
+      "too_old": "This Outpost is too old. Update it to 0.6.0 or later",
+      "unsupported": "This Outpost uses a newer data format. Update this integration"
+    },
+    "abort": {
+      "already_configured": "This Outpost is already added",
+      "reconfigure_successful": "The address was changed"
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "severe_alert": { "name": "Severe alert" },
+      "data_problem": { "name": "Data problem" }
+    },
+    "sensor": {
+      "temperature": { "name": "Temperature" },
+      "feels_like": { "name": "Feels like" },
+      "dew_point": { "name": "Dew point" },
+      "humidity": { "name": "Humidity" },
+      "wind_speed": { "name": "Wind speed" },
+      "wind_gust": { "name": "Wind gust" },
+      "wind_direction": { "name": "Wind direction" },
+      "pressure": { "name": "Pressure" },
+      "visibility": { "name": "Visibility" },
+      "uv_index": { "name": "UV index" },
+      "generated_at": { "name": "Last update" },
+      "air_quality": { "name": "Air quality" },
+      "pm2_5": { "name": "PM2.5" },
+      "pm10": { "name": "PM10" },
+      "ozone": { "name": "Ozone" },
+      "nitrogen_dioxide": { "name": "Nitrogen dioxide" },
+      "sulphur_dioxide": { "name": "Sulphur dioxide" },
+      "carbon_monoxide": { "name": "Carbon monoxide" },
+      "alerts": { "name": "Alerts", "unit_of_measurement": "alerts" }
+    }
+  }
+}

@@ -1,0 +1,3 @@
+# Brings the Home Assistant version it was made for. habluetooth must match that version.
+pytest-homeassistant-custom-component==0.13.375
+habluetooth==7.1.2
