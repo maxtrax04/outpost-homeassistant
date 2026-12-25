@@ -96,7 +96,7 @@ async def test_no_alerts_source_is_not_zero_alerts(hass, aioclient_mock, entry, 
 
 
 async def test_an_older_outpost(hass, aioclient_mock, entry, weather) -> None:
-    """0.6.0 wrote no hourly forecast, precipitation, or air quality."""
+    """Early versions wrote no hourly forecast, precipitation, or air quality."""
     for key in ("hourly", "air_quality"):
         del weather[key]
     del weather["sources"]["air_quality"]
